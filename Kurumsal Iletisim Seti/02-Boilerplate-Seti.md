@@ -8,7 +8,7 @@
 | Hazırlanma Tarihi | 10 Temmuz 2026 |
 | Son Kontrol Tarihi | 10 Temmuz 2026 |
 | Bağlı olduğu belge | İİ-KİS-01 Tek Doğruluk Dosyası |
-| Statü | K-02 (kuruluş tarihi) ve K-04 (unvan yazımı) kararları kapanmadan yayına verilemez. |
+| Statü | İİ-KİS-01'deki B-2 kararı (kuruluş günü: 21/22 Mart 2021) kapanmadan yayına verilemez; metinlerdeki "22 Mart" ifadesi tescil belgesi teyidine tabidir. |
 
 **Kullanım notu:** Boilerplate (hazır kurum tanıtım metni), basın bültenlerinin sonunda, kurumsal sunumlarda, iş birliği dosyalarında ve web sitesi hakkımızda özetlerinde değiştirilmeden kullanılan standart metindir. Aşağıdaki üç sürüm yalnızca uzunluk bakımından farklıdır; bilgi içeriği çelişemez. Metinlerdeki sayısal veriler (26 ülke, 130 bölge) derneğimizin site beyanıdır; her kullanım öncesinde Tek Doğruluk Dosyası'ndaki güncel değerlerle karşılaştırılır.
 
@@ -28,7 +28,7 @@
 
 ## 3. UZUN SÜRÜM (yaklaşık 300 kelime)
 
-İnsan İzi Uluslararası İnsani Yardım Derneği, 2010'da bir avuç gönüllünün "iyilikte iz bırakma" arzusuyla yola çıktı. On yılı aşkın gönüllü çalışmanın ardından, 22 Mart 2021 Dünya Su Günü'nde resmî dernek statüsü kazandık; bu tarihin seçimi tesadüf değildi, çünkü hikâyemiz temiz suya erişimi olmayan köylerde açılan ilk kuyularla başladı.
+İnsan İzi Uluslararası İnsani Yardım Derneği, 2010'da bir avuç gönüllünün "iyiliğin izi kalıcı olur" inancıyla yola çıktı. On yılı aşkın gönüllü çalışmanın ardından, 22 Mart 2021 Dünya Su Günü'nde resmî dernek statüsü kazandık; bu tarihin seçimi tesadüf değildi, çünkü hikâyemiz temiz suya erişimi olmayan köylerde açılan ilk kuyularla başladı.
 
 Bugün 26 ülke ve 130 bölgede çalışıyoruz. Afrika ve Asya'da açtığımız su kuyularıyla ihtiyaç sahibi toplulukların temiz ve içilebilir suya kavuşmasını sağlıyoruz; her kuyu tamamlandığında bağışçımızla kuyunun koordinatlarını ve fotoğraflarını paylaşıyoruz. Türkiye, Afrika, Asya ve Balkanlar'da yetim çocuklarımızın eğitimlerini sürdürebilmeleri için ailelerine düzenli destek ulaştırıyor; kurban, adak, akika ve zekât emanetlerini titizlikle yerine getiriyoruz.
 

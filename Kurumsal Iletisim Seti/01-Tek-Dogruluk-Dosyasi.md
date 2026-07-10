@@ -4,233 +4,180 @@
 | Belge Kimliği | |
 |---|---|
 | Belge No | İİ-KİS-01 |
-| Sürüm | 1.0 (Taslak — Yönetim Onayı Bekliyor) |
+| Sürüm | 1.1 (Taslak — Yönetim Onayı Bekliyor; v0.9 iç belgesiyle birleştirilmiştir) |
 | Hazırlanma Tarihi | 10 Temmuz 2026 |
-| Son Kontrol Tarihi | 10 Temmuz 2026 |
+| Canlı kaynak teyidi | 7 Temmuz 2026 (v0.9 çalışması, resmî siteden canlı) · 10 Temmuz 2026 (arama dizini çapraz kontrolü) |
 | Hazırlayan | Kurumsal İletişim Çalışması |
-| Statü | Bu belge yönetim kurulu onayı alınmadan hiçbir dış iletişimde tek başına kaynak olarak kullanılamaz. |
+| Statü | Bu belge yönetim kurulu onayı alınmadan hiçbir dış iletişimde tek başına kaynak olarak kullanılamaz. Onay sonrası v2.0 olarak yayımlanır. |
+
+**Bu dosya, derneğimizin resmî kimlik bilgilerinin tek geçerli kaynağıdır.** Web sitemizde, basılı materyallerimizde, basın bültenlerimizde ve sosyal medya hesaplarımızda kullanılacak her kurumsal bilgi bu dosyadan kopyalanır; ezberden yazılmaz. B bölümündeki alanlar yönetim kararı beklemektedir; karar verilene kadar bu alanlar yeni materyallerde kullanılmaz.
 
 ---
 
-## 0. YÖNTEM VE VERİ GÜVENİLİRLİK NOTU
+## A · DOĞRULANMIŞ KURUMSAL BİLGİLERİMİZ
 
-Bu belgedeki veriler, 10 Temmuz 2026 tarihinde derneğimizin resmî web sitesinin (insanizi.org) arama motoru dizinlerine yansıyan güncel içeriğinden ve ikincil kaynaklardan (resmî kayıt siteleri, basın haberleri) derlenmiştir.
+Aşağıdaki değerler 7 Temmuz 2026 tarihinde resmî web sitemizden canlı olarak alınmış, 10 Temmuz 2026'da ikinci kaynaklarla çapraz kontrol edilmiştir. Kaynak sayfa her satırda belirtilmiştir.
 
-**Erişim kısıtı tespiti:** Çalışmanın yürütüldüğü ortamın ağ politikası nedeniyle insanizi.org sitesine doğrudan sayfa erişimi sağlanamamıştır. Bu nedenle sitede yer alan bazı verilere (özellikle banka hesap/IBAN bilgileri ve güncel bağış bedelleri) ulaşılamamış; bu alanlar **[CANLI TEYİT GEREKİR]** etiketiyle işaretlenmiştir. Etiketli hiçbir alan, siteden birebir doğrulama yapılmadan hiçbir belgeye, karta veya yayına aktarılamaz.
-
-Veri güvenilirlik kademeleri:
-- **(A) Çok kaynaklı teyit:** Birden fazla bağımsız kaynakta aynı biçimde geçen bilgi.
-- **(B) Tek kaynak:** Yalnızca bir kaynakta tespit edilen bilgi; kullanım öncesi teyit önerilir.
-- **[CANLI TEYİT GEREKİR]:** Ulaşılamayan veya güncelliği doğrulanamayan bilgi.
-
----
-
-## 1. KURUMSAL KİMLİK
-
-| Alan | Bilgi | Güvenilirlik |
+| Alan | Resmî Değer | Kaynak |
 |---|---|---|
-| Resmî unvan | İnsan İzi Uluslararası İnsani Yardım Derneği | (A) — yazım farkı için bkz. Karar K-04 |
-| Kısa ad | İnsan İzi Derneği / İnsan İzi | (A) |
-| Kurumsal slogan | "İyilikte İz Bırak" | (B) — basın kaynaklı; sitedeki güncel kullanım teyit edilmelidir |
-| Hukuki statü | Dernek (Türkiye Cumhuriyeti mevzuatına tabi) | (A) |
-| Resmî kayıt | Gönüllüyüz Biz (gonulluyuzbiz.gov.tr) sisteminde 16247 kuruluş numarası ile kayıtlıdır | (B) |
-| Dernek kütük numarası | [CANLI TEYİT GEREKİR] — DERBİS/İçişleri Bakanlığı kaydından alınmalıdır | — |
-| Gönüllü hareket başlangıcı | 2010 | (A) — bkz. Karar K-02 |
-| Resmî dernek statüsü | 22 Mart 2021 (Dünya Su Günü) | (A) — bkz. Karar K-02 |
-| Faaliyet coğrafyası | 26 ülke, 130 bölge | (A) — site kaynaklı beyan |
-| Genel merkez | Üsküdar / İstanbul | (A) — açık adres için bkz. Karar K-01 |
+| Resmî unvan | **İnsan İzi Uluslararası İnsani Yardım Derneği** | Hakkımızda · KVKK metni |
+| Hukuki statü | **Dernek.** Hiçbir materyalde "vakıf" ifadesi kullanılmaz. | Tüm resmî kanallar |
+| Marka / kısa ad | İnsan İzi (logo yazımı: insanizi) | Logo standardı |
+| Slogan | "İyiliğin izi kalıcı olur" · Kampanya etiketi: **#izbırak** | X profili · site |
+| Kuruluş anlatısı | 2010'da gönüllülük temelli hareket olarak başladık; **[B-2 kararı]** tarihinde resmî dernek statüsü kazandık. | Hakkımızda |
+| Dernek kütük no | 34-266-155 | KVKK metni |
+| Yardım toplama izni | 2860 sayılı Kanun uyarınca Valilik Makamının **10.04.2025** tarih ve **870862** sayılı olur'u; güncel izin numarası: **34.2025.2959** (kamu kurumundan ikinci teyit henüz yapılmadı) | Site footer / İletişim |
+| Telefon | 0 850 532 25 40 | İletişim |
+| WhatsApp hattı | 0530 819 81 00 (wa.me/905308198100) | Site geneli |
+| E-posta | info@insanizi.org | İletişim |
+| Web sitesi | **insanizi.org** — tek resmî sitemizdir (insanizi.org.tr için bkz. B-6) | — |
+| Instagram | instagram.com/insaniziorg | Site footer |
+| Facebook | facebook.com/insaniziorg | Site footer |
+| YouTube | youtube.com/@insaniziorg | Site footer |
+| X (Twitter) | x.com/insaniziorg | Site footer |
+| TikTok / LinkedIn | Resmî hesabımız **bulunmamaktadır**; açıldığında bu dosya güncellenir. Bu adlarla açılmış hesaplar bize ait değildir. | Footer taraması |
+| Faaliyet coğrafyası | 26 ülke, 130 bölge (site beyanı; ülke/bölge listesi yayında değil — dış kullanımda "beyan" niteliği belirtilir, bkz. Kullanım Kuralı 6) | Hakkımızda |
 
-### 1.1 Misyon (site beyanından derlenmiştir — birebir alıntı için canlı teyit önerilir)
+### A-1 · Misyon ve vizyon (site beyanından derlenmiştir; birebir alıntı yayına girmeden canlı kopyalanır)
 
-Derneğimiz; din, dil, ırk ayrımı gözetmeksizin ihtiyaç sahibi topluluklara umut taşımayı, insan onurunu destekleyen kalıcı projelerle geleceği şekillendirmeyi görev edinmiştir.
+- **Misyon:** Din, dil, ırk ayrımı gözetmeksizin ihtiyaç sahibi topluluklara umut taşımak; insan onurunu destekleyen kalıcı projelerle geleceği şekillendirmek.
+- **Vizyon:** Sosyal adaleti merkezine alan yaklaşımla projeleri geleneksel insani yardımın ötesine taşımak; sürdürülebilir çözümlerle iyiliğin izini kalıcı kılmak.
+- **İlkeler:** İnsan onuru merkezli yaklaşım; siyasi bağımsızlık; şeffaflık; ulusal ve uluslararası mevzuata uygunluk; kâr amacı gütmeyen yapı.
 
-### 1.2 Vizyon (site beyanından derlenmiştir — birebir alıntı için canlı teyit önerilir)
+### A-2 · Proje portföyü (bağış kataloğu ve site sayfalarından)
 
-Sosyal adaleti merkezine alan yaklaşımıyla projelerini geleneksel insani yardımın ötesine taşımak; toplumsal kalkınmanın anahtarı olan sürdürülebilir çözümler üreterek iyiliğin izini kalıcı kılmak.
+| Proje / Faaliyet | Not |
+|---|---|
+| Su kuyuları (Afrika + Asya) | Gerçek taahhüt: kuyu tamamlandığında bağışçıyla **koordinat + fotoğraf** paylaşılır. "Canlı takip / uydu takibi" gibi bir özellik yoktur ve vaat edilemez. |
+| Yemek ikramı (Afrika) | Katalogda tek seferlik seçenekler mevcuttur; bağışçı ismine özel **video gönderilmektedir** (katalog beyanı). |
+| Yetim sponsorluğu | Türkiye, Afrika, Asya, Balkanlar; aylık düzenli destek. |
+| Kurban / adak / akika / şükür | Vekâletle kesim ve dağıtım. |
+| Zekât | Tahsis esaslı kullanım. |
+| Gazze / acil yardım | Kriz bölgeleri acil destekleri. |
+| Deprem bölgesi projeleri | 69 gün sıcak yemek, okul onarımı, çanta/kırtasiye, "Yaşam Çiçeği" psikososyal destek programı. |
+| İyilik Köyü (Tanzanya) | ~70.000 m² yerleşke anlatısı; okul, yetimhane, sağlık ocağı, atölyeler, akıllı tarım. |
+| Süt Keçisi · Meyve Fidanı | Sürdürülebilir geçim projeleri. |
 
-### 1.3 Temel ilkeler (site beyanından derlenmiştir)
-
-- Temel insan haklarına bağlılık; insan onurunu merkeze alan yaklaşım.
-- Hiçbir siyasi parti veya oluşumun etkisi altında kalmadan bağımsız çalışma.
-- Şeffaflık; ulusal ve uluslararası mevzuata uygun faaliyet.
-- Kâr amacı gütmeyen yapı.
-
----
-
-## 2. İLETİŞİM BİLGİLERİ
-
-| Alan | Bilgi | Güvenilirlik |
-|---|---|---|
-| Adres | Aziz Mahmut Hüdayi Mahallesi, Mehmet Paşa Değirmeni Sokak No: 20, Üsküdar / İstanbul | (B) — bkz. Karar K-01 |
-| Telefon 1 | +90 850 532 25 40 | (B) — [CANLI TEYİT GEREKİR] |
-| Telefon 2 | +90 530 819 81 00 | (B) — [CANLI TEYİT GEREKİR] |
-| E-posta | info@insanizi.org | (A) |
-| Web sitesi | www.insanizi.org | (A) |
-
----
-
-## 3. DİJİTAL VARLIKLAR
-
-| Kanal | Adres | Güvenilirlik |
-|---|---|---|
-| Web sitesi | insanizi.org (TR: insanizi.org/tr) | (A) |
-| Online bağış sayfası | insanizi.org/bagis/ | (A) |
-| Instagram | instagram.com/insaniziorg | (A) |
-| Facebook | facebook.com/insaniziorg | (A) |
-| X (Twitter) | x.com/insaniziorg | (A) |
-| LinkedIn | linkedin.com/company/insanizi | (A) |
-| YouTube | [CANLI TEYİT GEREKİR] | — |
+**Etki verisi kullanım notu:** "Deprem bölgesinde 69 günde 1.051.000 kişiye üç öğün sıcak yemek" ifadesi resmî site beyanıdır; ancak metodolojisi ("kişi" mi "öğün" mü, mükerrer sayım) yayında değildir. Bu rakam, "69 Günün Raporu" (İİ-KİS-08) kanıt dosyası yayımlanana kadar yalnızca "site beyanı" ibaresiyle kullanılır.
 
 ---
 
-## 4. FAALİYET GÖSTERGELERİ (SİTE VE BASIN BEYANLARINDAN)
+## B · YÖNETİM KARARI BEKLEYEN ALANLAR
 
-| Gösterge | Değer | Kaynak ve not |
-|---|---|---|
-| Faaliyet yürütülen ülke sayısı | 26 | Site (hakkımızda) — (A) |
-| Faaliyet yürütülen bölge sayısı | 130 | Site (hakkımızda) — (A) |
-| Deprem bölgesinde sıcak yemek ulaştırılan kişi sayısı | 1.051.000 kişi (69 günde, günde üç öğün) | Site (deprem bölgesi projeleri) — (B); "69 Günün Raporu" çalışmasının ana verisidir |
-| Su kuyusu tamamlanma süresi | Yaklaşık 3 ay | Site beyanı — (B); proje türüne göre değişebilir, bkz. Karar K-06 |
+Karar kutuları kapatılmadan ilgili alan hiçbir yeni materyalde kullanılamaz.
 
-**Tespit:** Yukarıdaki sayılar dışında (toplam kuyu sayısı, sponsorluğu sürdürülen yetim sayısı, yıllık bağışçı sayısı gibi) kamuya açık kaynaklarda doğrulanabilir kurumsal istatistik tespit edilememiştir. Bu göstergeler yönetimden talep edilmeli ve teyitli olarak bu dosyaya eklenmelidir.
+### B-1 · Resmî adres — sitede iki farklı numara ve üç farklı yazım
+
+- İletişim sayfası ve footer: **"Aziz Mahmut Hüdayi Mahallesi Mehmet Paşa Değirmeni Sok. No:20 Üsküdar/İstanbul"**
+- KVKK metni (veri sorumlusu): **"…Mehmetpaşa Değirmeni Sokağı No:30 İstanbul/Üsküdar"** ve ayrıca "Aziz Mahmut Hüdayi Mahallesi, Mehmet Paşa Değirmeni Sokak, No 30"
+- Numara (20/30) dışında "Mahmut/Mahmud" ve "Mehmet Paşa/Mehmetpaşa" yazımları da farklıdır.
+
+**Karar:** Resmî adres, dernek kayıt evrakı/tapu-kira belgesinden teyit edilerek tek yazımla belirlenecek.
+Onaylı adres: ________________________________________________
+**Tarih:** ____ / ____ / ______ **İmza:** ________________
+
+### B-2 · Kuruluş tarihi — sitede iki farklı tarih
+
+- Hakkımızda: **22 Mart 2021** · SSS: **21 Mart 2021** ("Dünya Su Günü'nde" ifadesiyle)
+- Değerlendirme notu: Dünya Su Günü 22 Mart'tır; SSS'teki "Su Günü" atfı 22 Mart anlatısıyla uyumludur. Nihai karar resmî tescil belgesine göre verilmelidir.
+
+**Karar:** Tescil belgesindeki tarih esas alınacak. Onaylı tarih: ______ Mart 2021
+**Tarih:** ____ / ____ / ______ **İmza:** ________________
+
+### B-3 · Ziraat Bankası USD hesabı — hesap numarasında eksik hane
+
+Sitede hesap no **9682154** (7 hane) yazılıdır; oysa IBAN içindeki hesap dizisi **96821545**'tir (TL/EUR satırlarıyla aynı). **Bankadan alınacak resmî hesap dökümüyle teyit edilip sitede düzeltilmelidir.**
+
+**Karar / düzeltme onayı:** ________________ **Tarih:** ____ / ____ / ______ **İmza:** ________________
+
+### B-4 · Ziraat Katılım USD hesabı — Ek No ile IBAN uyuşmuyor
+
+Sitede Ek No **5010** yazılıdır; oysa IBAN **…0000 02** ile bitmektedir (Ek No 2 olmalıdır görünümünde). **Banka dökümüyle teyit gereklidir.**
+
+**Karar / düzeltme onayı:** ________________ **Tarih:** ____ / ____ / ______ **İmza:** ________________
+
+### B-5 · Para birimi etiketi standardı
+
+Banka hesapları sayfasında "EUR" ve "EURO" karışık kullanılmaktadır. Önerimiz: tüm materyallerde **TL / USD / EUR** standardı.
+
+**Karar:** ( ) TL-USD-EUR standardı onaylandı **Tarih:** ____ / ____ / ______ **İmza:** ________________
+
+### B-6 · insanizi.org.tr alan adı
+
+Alan adı çözümlenmemektedir (7 Temmuz 2026 itibarıyla DNS kaydı yok). Boş alan adı, kampanya döneminde sahte site/sahte IBAN riskine kapı bırakır. Sahiplik ve yönlendirme kararı verilene kadar **hiçbir materyalde yazılmaz.**
+
+**Karar:** ( ) Alınacak ve insanizi.org'a yönlendirilecek ( ) Kullanılmayacak
+**Tarih:** ____ / ____ / ______ **İmza:** ________________
+
+### B-7 · Kurucu Başkan / yönetim bilgisi standardı
+
+Sitede "Kurucu Başkan" sayfası bulunmaktadır; ancak yönetim kurulu ve denetim kurulu listesi kamuya açık değildir (bkz. İİ-KİS-03 Şeffaflık çalışması). Ayrıca kamuoyunda "İnsan İzi Vakfı" adlı ayrı bir kuruluşla ad benzerliği karışıklığı riski tespit edilmiştir; derneğimiz materyallerinde "vakıf" ifadesinin kullanılmaması bu nedenle de kritiktir.
+
+**Karar:** Yönetim/denetim kurulu listesi yayına eklenecek mi? ( ) Evet, İİ-KİS-03 kapsamında ( ) Hayır
+**Tarih:** ____ / ____ / ______ **İmza:** ________________
 
 ---
 
-## 5. PROJE PORTFÖYÜ
+## C · RESMÎ BANKA HESAPLARIMIZ
 
-Aşağıdaki portföy, sitenin dizinlenmiş sayfalarından tespit edilmiştir. Bağış bedelleri bilinçli olarak bu tabloya alınmamıştır; güncel bedeller yalnızca canlı siteden teyitle kullanılmalıdır.
+Kurumumuz adına **yalnızca aşağıdaki IBAN'lar geçerlidir.** Farklı bir hesap numarası içeren her bağış talebi sahteciliktir; fark edildiğinde derhâl kurumsal iletişim birimine bildirilir. (Kaynak: insanizi.org/tr/banka-hesaplari · canlı teyit 7 Temmuz 2026)
 
-| Proje / Faaliyet | Kapsam özeti | Site sayfası |
-|---|---|---|
-| Afrika Su Kuyusu | Su yoksunluğu yaşanan bölgelerde elektrikli ve tulumbalı su kuyuları | /tr/afrika-su-kuyusu |
-| Asya Su Kuyusu | Asya ülkelerinde suya erişimi kısıtlı köylerde su kuyuları | [CANLI TEYİT GEREKİR — sayfa adresi] |
-| Yetim Sponsorluğu | Türkiye, Afrika, Asya ve Balkanlar'da yetim çocuklara aylık nakit destek, eğitim desteği, etkinlikler | /tr/yetim |
-| Kurban Organizasyonu | Vekâletle kurban, adak, akika, şükür kurbanı; ağırlıklı olarak Afrika'da kesim ve dağıtım | [CANLI TEYİT GEREKİR — sayfa adresi] |
-| Zekât | Türkiye, Filistin ve diğer bölgelerde tespit edilen ihtiyaç sahiplerine gıda, barınma, sağlık alanlarında tahsis | Bağış SSS: /tr/bagis-sss |
-| Ramazan Çalışmaları | Ramazan yardım organizasyonları ("İyiliğin İzi Bu Ramazan da Her Yerde" kampanyası tespit edilmiştir) | Site haber sayfaları |
-| Deprem Bölgesi Projeleri | Sıcak yemek (69 gün), okul çantası ve kırtasiye desteği, okul onarım ve boyama, "Yaşam Çiçeği" psikososyal destek programı | /tr/deprem-bolgesi-projeleri |
-| Acil Afet Yardımı | Doğal afet, savaş ve kriz bölgelerinde acil yardım | Site geneli |
-| Ayni ve Nakdî Destek | Gıda kolisi ve benzeri düzenli destekler | Site geneli |
-| İyilik Köyü | Tanzanya (Darüsselam) merkezli; okul, yetimhane, cami, sağlık ocağı, misafirhane, atölyeler ve akıllı tarım alanlarını içeren sürdürülebilir yerleşke modeli | Basın: AA, İHA, Ensonhaber |
-| Süt Keçisi | Belirlenen bölgelerde ailelere bir dişi, bir erkek süt keçisi teslimi; süt ihtiyacı ve gelir modeli | /tr/sut-kecisi |
-| Meyve Fidanı | Tarımsal geçim kaynağı oluşturmaya yönelik fidan dağıtımı | [CANLI TEYİT GEREKİR — sayfa adresi] |
-
----
-
-## 6. BANKA HESAP BİLGİLERİ (IBAN TABLOSU)
-
-**Tespit:** Banka hesap ve IBAN bilgileri, erişim kısıtı nedeniyle bu çalışmada canlı siteden çekilememiştir. Aşağıdaki tablo, sitenin "banka hesap numaraları" bölümünden **birebir kopyalanarak** doldurulmalı; doldurma işlemi iki kişi tarafından karşılıklı okuma ile kontrol edilmelidir. IBAN'da tek karakter hatası bağışın kaybına yol açabileceğinden, bu tablo onaylanmadan hiçbir belgeye IBAN yazılamaz.
-
-| Banka | Şube | Hesap Adı | Para Birimi | IBAN |
+| Banka | Para Birimi | Hesap No | Ek No | IBAN |
 |---|---|---|---|---|
-| [CANLI TEYİT GEREKİR] | | | TL | TR__ ____ ____ ____ ____ ____ __ |
-| [CANLI TEYİT GEREKİR] | | | USD (1. satır) | TR__ ____ ____ ____ ____ ____ __ |
-| [CANLI TEYİT GEREKİR] | | | USD (2. satır — bkz. Karar K-03) | TR__ ____ ____ ____ ____ ____ __ |
-| [CANLI TEYİT GEREKİR] | | | EUR | TR__ ____ ____ ____ ____ ____ __ |
+| Albaraka Türk | TL | 9278456 | 1 | TR71 0020 3000 0927 8456 0000 01 |
+| Albaraka Türk | USD | 9278456 | 2 | TR44 0020 3000 0927 8456 0000 02 |
+| Albaraka Türk | EUR | 9278456 | 3 | TR17 0020 3000 0927 8456 0000 03 |
+| Ziraat Bankası | TL | 96821545 | 5001 | TR66 0001 0009 1796 8215 4550 01 |
+| Ziraat Bankası | USD — bkz. B-3 | 9682154* | 5010 | TR76 0001 0004 0396 8215 4550 10 |
+| Ziraat Bankası | EUR | 96821545 | 5009 | TR06 0001 0004 0396 8215 4550 09 |
+| Ziraat Katılım | TL | 173-2176265 | 1 | TR45 0020 9000 0217 6265 0000 01 |
+| Ziraat Katılım | USD — bkz. B-4 | 173-2176265 | 5010* | TR18 0020 9000 0217 6265 0000 02 |
+| Ziraat Katılım | EUR | 173-2176265 | 8 | TR50 0020 9000 0217 6265 0000 08 |
 
-Havale/EFT (banka içi transfer / bankalar arası elektronik fon transferi) açıklama satırı standardı: Bağışçıdan açıklama alanına **bağış türü + ad soyad + telefon** yazması istenir; kayıt tamamlandığında bağışçıya kısa mesaj (SMS) ile bilgi verilir. (Site beyanı — (B))
+\* işaretli değerler sitede bu şekilde yayınlanmıştır; B-3/B-4 kararı sonrası banka dökümüne göre düzeltilecektir. IBAN'lar okunabilirlik için 4'lü gruplandırılmıştır; kopyalarken boşluksuz kullanılabilir.
+
+**Havale/EFT** (banka içi transfer / bankalar arası elektronik fon transferi) **açıklama standardı:** bağışçıdan açıklama alanına **bağış türü + ad soyad + telefon** yazması rica edilir; kayıt tamamlandığında bağışçıya SMS (kısa mesaj) ile bilgi verilir.
 
 ---
 
-## 7. YÖNETİM KARARI BEKLEYEN ALANLAR
+## D · KULLANIM KURALLARIMIZ
 
-Aşağıdaki alanlarda kaynaklar arasında çelişki veya eksiklik tespit edilmiştir. Bu çalışma kapsamında karar verilmemiş; karar yetkisi yönetim kuruluna bırakılmıştır. Her kutu karara bağlanmadan ilgili alan hiçbir belgede kullanılamaz.
+1. **Tek kaynak:** Kurumsal bilgi içeren her materyal (web, baskı, bülten, kart, sosyal medya) bu dosyadan kopyalanır; ezberden yazılmaz.
+2. **Karar bekleyen alan kullanılmaz:** B bölümü karara bağlanmadan adres, kuruluş tarihi ve işaretli hesap satırları yeni materyale yazılmaz.
+3. **Değişiklik prosedürü:** Bu dosyada değişiklik yalnızca yönetim onayı ile yapılır; sürüm numarası ve tarih güncellenir, eski sürüm arşivlenir.
+4. **Yayın öncesi kontrol:** Kurumsal bilgi içeren her yeni materyal, yayına alınmadan önce bu dosyayla karşılaştırılır (ikinci göz kuralı).
+5. **Sahte hesap bildirimi:** Kurumumuz adına farklı IBAN/hesap gören her çalışan ve gönüllü, durumu aynı gün kurumsal iletişime bildirir.
+6. **Rakam disiplini:** Doğrulanamayan hiçbir rakam kesin bilgi gibi yazılmaz; metodolojisi yayımlanmamış etki rakamları yalnızca "beyanımızdır" çerçevesiyle ve kaynak/tarih dipnotuyla kullanılır.
+7. **Onurlu dil:** Yardım ulaştırdığımız kişiler için onur kırıcı ifadeler kullanılamaz; standart ifadeler "ihtiyaç sahibi topluluklar", "destek verdiğimiz aileler", "yetim kardeşlerimiz"dir.
+8. **Bağışçı kartlarında tutar yazılmaz:** Bağışçıya giden kart ve teşekkür materyallerinde TL tutarı yer almaz.
+9. **Var olmayan özellik vaat edilmez:** Su kuyusunda taahhüdümüz tamamlanınca koordinat + fotoğraf paylaşımı; yemek ikramında bağışçı ismine özel videodur. Bunların dışında bir izleme/takip özelliği yazılamaz.
 
-### KARAR K-01 — Resmî yazışma adresi
+---
 
-**Tespit:** Kamuya açık kaynaklarda adres "Aziz Mahmut Hüdayi Mahallesi, Mehmet Paşa Değirmeni Sokak No: 20, Üsküdar/İstanbul" olarak geçmektedir; ancak sitedeki iletişim sayfası ile künye/alt bilgi (footer) alanında farklı adres yazımları bulunduğu bildirilmiştir. Tüm belgelerde kullanılacak tek yazım belirlenmelidir.
+## E · ONAY SONRASI EŞİTLENECEK YERLER (kontrol listesi)
 
-- ( ) Seçenek A: Sitedeki iletişim sayfası yazımı esas alınsın (birebir): ________________________________
-- ( ) Seçenek B: Resmî kütük kaydındaki adres esas alınsın (birebir): ________________________________
+( ) Site footer'ı (tüm sayfalar) ( ) İletişim sayfası ( ) KVKK aydınlatma metni ( ) SSS ("ne zaman kuruldu?" cevabı)
+( ) Hakkımızda sayfası ( ) Banka hesapları sayfası (B-3, B-4, B-5) ( ) Bağış dekontu/makbuz şablonları
+( ) Basılı materyaller (broşür, kartvizit, antetli kâğıt) ( ) Sosyal medya profilleri (bio + iletişim) ( ) Google Haritalar/işletme kaydı
+( ) Basın kiti ve boilerplate seti (Belge 02) ( ) İmza blokları (e-posta)
 
-**Karar:** ________________ **Tarih:** ____ / ____ / ______ **İmza:** ________________
+---
 
-### KARAR K-02 — Kuruluş tarihi beyanı
+## F · ONAY VE İMZA BLOĞU
 
-**Tespit:** Kaynaklarda iki tarih bir arada geçmektedir: gönüllü hareket başlangıcı olarak 2010; resmî dernek statüsü olarak 22 Mart 2021. Kurumsal metinlerde hangi ifadenin esas alınacağı belirlenmelidir.
-
-- ( ) Seçenek A: "2010'dan bu yana" (hareket başlangıcı esas; yanına "2021'de resmî dernek statüsü" açıklaması zorunlu)
-- ( ) Seçenek B: "22 Mart 2021'de kurulmuştur" (yalnızca resmî statü esas)
-- ( ) Seçenek C: Çift beyan standardı: "2010'da gönüllü bir hareket olarak yola çıkan derneğimiz, 22 Mart 2021 Dünya Su Günü'nde resmî dernek statüsü kazanmıştır." (tüm belgelerde bu cümle aynen kullanılır)
-
-**Karar:** ________________ **Tarih:** ____ / ____ / ______ **İmza:** ________________
-
-### KARAR K-03 — İki USD hesap satırı
-
-**Tespit:** Sitede iki ayrı USD (Amerikan doları) hesap satırı bulunduğu bildirilmiştir. Bu durumun nedeni (iki ayrı banka, biri kapanmış eski hesap, biri kurban/özel kampanya hesabı vb.) belgelenmeli ve dış iletişimde tek standart belirlenmelidir.
-
-- ( ) Seçenek A: Her iki hesap da aktiftir; tabloda ikisi de amaç etiketiyle yer alsın (ör. "Genel Bağış — USD", "Kurban — USD")
-- ( ) Seçenek B: Yalnızca şu hesap kullanılsın, diğeri siteden kaldırılsın: ________________________________
-
-**Karar:** ________________ **Tarih:** ____ / ____ / ______ **İmza:** ________________
-
-### KARAR K-04 — Resmî unvan yazımı
-
-**Tespit:** Resmî kayıt sisteminde unvan "İNSAN İZİ ULUSLAR ARASI İNSANİ YARDIM DERNEGİ" biçiminde (ayrı yazım), sitede ve basında "İnsan İzi Uluslararası İnsani Yardım Derneği" biçiminde (bitişik yazım) geçmektedir. Hukuki belgelerde kütük kaydındaki yazım zorunlu olabilir; iletişim belgelerinde kullanılacak standart belirlenmelidir.
-
-- ( ) Seçenek A: Tüm belgelerde "Uluslararası" (bitişik) kullanılsın; yalnızca resmî/hukuki evrakta kütük yazımı esas alınsın
-- ( ) Seçenek B: Tüm belgelerde kütük kaydındaki yazım aynen kullanılsın
-
-**Karar:** ________________ **Tarih:** ____ / ____ / ______ **İmza:** ________________
-
-### KARAR K-05 — Kurucu ve yönetim kurulu bilgisi
-
-**Tespit:** Kamuya açık kaynaklarda derneğimizin yönetim kurulu başkanı ve kurucularına ilişkin doğrulanabilir bilgi tespit edilememiştir. Bir kaynakta (Onedio) "İnsan İzi Vakfı kurucusu Umut Sarıkaya" ifadesi geçmektedir; bu kuruluşun ("İnsan İzi Vakfı") derneğimizle aynı tüzel kişilik olmadığı değerlendirilmektedir ve karıştırılma riski taşımaktadır. Yönetim kurulu listesi yönetimden teyitli olarak alınmalı; ayrıca ad benzerliği taşıyan kuruluşlarla karışmayı önleyici iletişim standardı değerlendirilmelidir.
-
-- ( ) Yönetim kurulu listesi ekte onaylanmıştır (Ek-1)
-- ( ) Ad benzerliği konusunda ayrıca kurumsal açıklama hazırlansın: Evet ( ) Hayır ( )
-
-**Karar:** ________________ **Tarih:** ____ / ____ / ______ **İmza:** ________________
-
-### KARAR K-06 — Su kuyusu bağış bedelleri ve süre beyanı
-
-**Tespit:** Bir arama kaydında tulumbalı kuyu bedeli 30.000 TL olarak geçmektedir; ancak bu verinin tarihi belirsizdir ve güncel olmayabilir. Tamamlanma süresi site beyanında "yaklaşık 3 ay" olarak tespit edilmiştir. Kuyu türlerine göre (tulumbalı, elektrikli; Afrika, Asya) güncel bedel ve süre tablosu canlı siteden teyitle onaylanmalıdır. Bağışçıya dönük kartlarda bedel yazılmayacağı için bu tablo yalnızca iç kullanım ve bağış danışmanlığı içindir.
-
-| Kuyu türü | Bölge | Güncel bedel | Beyan edilen süre |
+| | Ad Soyad / Birim | Tarih | İmza |
 |---|---|---|---|
-| [CANLI TEYİT GEREKİR] | | | |
+| Hazırlayan | Kurumsal İletişim | 10.07.2026 | |
+| Kontrol eden | İdari / Mali İşler | | |
+| Onaylayan | Yönetim Kurulu / Genel Başkan | | |
 
-**Karar:** ________________ **Tarih:** ____ / ____ / ______ **İmza:** ________________
-
----
-
-## 8. KULLANIM KURALLARI
-
-1. Bu dosya, derneğimizin tüm kurumsal iletişim belgelerinde künye niteliğindeki bilgiler (unvan, adres, iletişim, IBAN, kuruluş beyanı, faaliyet göstergeleri) için **tek geçerli kaynaktır**. Başka belgelerden veya hafızadan bilgi aktarımı yapılamaz.
-2. **[CANLI TEYİT GEREKİR]** etiketli hiçbir alan dış iletişimde kullanılamaz.
-3. 7. bölümdeki karar kutuları kapatılmadan ilgili alanlar hiçbir belgede yer alamaz.
-4. Sayısal göstergeler (ülke, bölge, kişi sayıları) yalnızca kaynak ve tarih dipnotu ile birlikte kullanılır; doğrulanamayan hiçbir rakam kesin bilgi gibi yazılamaz.
-5. Bağışçıya ve kamuya dönük kartlarda ve kampanya görsellerinde TL bağış bedeli yazılmaz.
-6. Yardım ulaştırılan kişiler için onur kırıcı ifadeler kullanılamaz; standart ifadeler "ihtiyaç sahibi topluluklar", "destek verdiğimiz aileler", "yetim kardeşlerimiz" biçimindedir.
-7. Su kuyusu iletişiminde verilebilecek taahhüt yalnızca şudur: kuyu tamamlandığında bağışçıyla koordinat ve fotoğraf paylaşılır. "Canlı takip", "uydu takibi" ve benzeri, mevcut olmayan hiçbir özellik vaat edilemez.
-8. Bu dosyada yapılacak her değişiklik sürüm numarası artırılarak kaydedilir; eski sürümler silinmez, arşivlenir.
-9. Dosya üç ayda bir ve her büyük kampanya öncesinde canlı site ile karşılaştırılarak güncellenir; kontrol tarihi belge kimliğine işlenir.
-
----
-
-## 9. ONAY VE İMZA BLOĞU
-
-Bu belgenin 1–6. bölümlerindeki bilgilerin doğruluğu kontrol edilmiş, 7. bölümdeki kararlar karara bağlanmış ve belge kurumsal iletişimde tek doğruluk kaynağı olarak yürürlüğe alınmıştır.
-
-| | Ad Soyad | Görev | Tarih | İmza |
-|---|---|---|---|---|
-| Hazırlayan | | | | |
-| Kontrol eden | | | | |
-| Onaylayan (Yönetim Kurulu adına) | | | | |
-
-Yürürlük tarihi: ____ / ____ / ______  Sürüm: ______
+Onay sonrası bu belge v2.0 olarak yayımlanır ve E bölümündeki eşitleme başlatılır.
 
 ---
 
 ## KAYNAKÇA VE KONTROL KAYDI
 
-Kontrol tarihi: 10 Temmuz 2026. Tüm kaynaklara aynı tarihte erişilmiştir.
-
-1. insanizi.org — Ana sayfa, Hakkımızda (/tr/hakkimizda), İletişim (/tr/iletisim), Bağış SSS (/tr/bagis-sss), Yetim (/tr/yetim), Afrika Su Kuyusu (/tr/afrika-su-kuyusu), Süt Keçisi (/tr/sut-kecisi), Deprem Bölgesi Projeleri (/tr/deprem-bolgesi-projeleri), Online Bağış (/bagis/) — arama motoru dizini üzerinden.
-2. gonulluyuzbiz.gov.tr — Kuruluş kaydı No. 16247.
-3. Anadolu Ajansı (aa.com.tr) — "İnsan İzi Derneğinin Tanzanya'da kurmayı hedeflediği İyilik Köyü projesi tanıtıldı".
-4. İhlas Haber Ajansı (iha.com.tr) — "İnsan İzi Derneği Tanzanya'da İyilik Köyü kuruyor".
-5. Ensonhaber — "İnsan İzi İnsani Yardım Derneği, Afrika'da İyilik Köyü projesini hayata geçiriyor".
-6. Maxi Haber (maxihaber.net) — "İnsan İzi Derneği Genel Merkezi Üsküdar'da Açıldı".
-7. derneks.com — İnsan İzi Derneği kaydı.
-8. LinkedIn (linkedin.com/company/insanizi), Instagram, Facebook, X hesapları.
+1. Tek Doğruluk Dosyası v0.9 (iç belge, Kurumsal İletişim Direktörlüğü) — tüm değerler 7 Temmuz 2026'da resmî siteden canlı alınmıştır.
+2. insanizi.org — Hakkımızda, İletişim, KVKK, Banka Hesapları (/tr/banka-hesaplari), SSS, bağış kataloğu (/bagis/).
+3. Web Sitesi Açık Dosyası (iç belge, ekran görüntülü bulgu raporu, canlı kontrol 1 Temmuz 2026) — B-1/B-2 çelişki kanıtları, teknik bulgular.
+4. gonulluyuzbiz.gov.tr kuruluş kaydı No. 16247; derneks.com kaydı; AA/İHA/Ensonhaber İyilik Köyü haberleri (10 Temmuz 2026 çapraz kontrol).
